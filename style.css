@@ -1,0 +1,113 @@
+
+   {
+    box-sizing: border-box;
+  }
+
+  body {
+    margin: 0;
+    padding: 40px 20px;
+    font-family: 'Trebuchet MS', Verdana, sans-serif;
+    background-color: #0d0d1a;
+    background-image: radial-gradient(circle at 50% 0%, #1c1c33 0%, #0d0d1a 60%);
+    color: #f4f1e8;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+ 
+  h1 {
+    font-size: 2.2rem;
+    text-align: center;
+    color: #ffd700;
+    text-shadow: 0 0 8px rgba(255, 215, 0, 0.5);
+    letter-spacing: 1px;
+    margin-bottom: 5px;
+  }
+
+  .subtitle {
+    text-align: center;
+    color: #b8b6a8;
+    font-style: italic;
+    margin-bottom: 30px;
+  }
+
+ 
+  .table-wrapper {
+    width: 100%;
+    max-width: 900px;
+    overflow-x: auto;
+    border-radius: 12px;
+    box-shadow: 0 0 25px rgba(255, 215, 0, 0.15);
+  }
+
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #16162b;
+  }
+
+ 
+  thead tr {
+    background-color: #ffd700;
+    color: #16162b;
+  }
+
+  th {
+    padding: 14px 16px;
+    text-align: left;
+    font-size: 0.95rem;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+  }
+
+  
+  td {
+    padding: 12px 16px;
+    border-bottom: 1px solid #2a2a45;
+    font-size: 0.95rem;
+  }
+
+  tbody tr:nth-child(even) {
+    background-color: #1c1c33;
+  }
+
+  tbody tr:hover {
+    background-color: #2b2b52;
+    transition: background-color 0.25s ease-in-out;
+    cursor: default;
+  }
+
+ 
+  td:first-child, th:first-child {
+    text-align: center;
+    width: 60px;
+    font-weight: bold;
+    color: #ffd700;
+  }
+
+ 
+  td:last-child, th:last-child {
+    text-align: right;
+    font-weight: bold;
+    color: #7ee787;
+  }
+
+  
+ 
+  footer {
+    margin-top: 25px;
+    font-size: 0.8rem;
+    color: #7a7a8c;
+    text-align: center;
+    max-width: 700px;
+  }
+
+  footer a {
+    color: #ffd700;
+    text-decoration: none;
+  }
+
+  footer a:hover {
+    text-decoration: underline;
+  }
